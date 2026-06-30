@@ -1,0 +1,13 @@
+# Executavel e objetos
+base-defense
+base-defense.exe
+*.o
+*.obj
+
+# Build do CMake
+build/
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.user
